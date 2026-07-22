@@ -1,2 +1,6 @@
 .env
-.venv/ .venv/
+.venv/
+*.csv
+*.txt
+__pycache__/
+.ipynb_checkpoints/
